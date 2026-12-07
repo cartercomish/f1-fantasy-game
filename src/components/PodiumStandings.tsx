@@ -54,6 +54,7 @@ export function PodiumStandings({ teams, leagueId }: { teams: FantasyTeam[]; lea
               className="w-full py-3 px-4 bg-[#2A2A35] rounded-b-lg hover:bg-[#353540] transition-colors text-center font-semibold"
             >
               {first?.ownerName ?? "—"}
+              {first && <span className="ml-1.5" role="img" aria-label="Season champion" title="2026 Champion">🏆</span>}
             </Link>
             <span className="text-[#FF1E00] font-bold mt-1">{first?.totalPoints ?? 0} PTS</span>
           </div>
@@ -155,6 +156,7 @@ export function PodiumStandings({ teams, leagueId }: { teams: FantasyTeam[]; lea
             className="w-full py-3 px-4 bg-[#2A2A35] rounded-b-lg hover:bg-[#353540] transition-colors text-center font-semibold"
           >
             {first?.ownerName ?? "—"}
+            {first && <span className="ml-1.5" role="img" aria-label="Season champion" title="2026 Champion">🏆</span>}
           </Link>
           <span className="text-[#FF1E00] font-bold mt-1">{first?.totalPoints ?? 0} PTS</span>
         </div>
